@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inner Child Reparenting – Then vs Now Thought Rewire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="app-shell">
+    <section class="card">
+      <div class="icon-wrap">
+        <span class="moon-icon">🧠</span>
+      </div>
+
+      <p class="eyebrow">INNER CHILD REPARENTING</p>
+
+      <h1>Then vs Now Thought Rewire</h1>
+
+      <p class="subtitle">
+        Choose a belief you learned early. Then gently compare it with what is
+        true for you now.
+      </p>
+
+      <div class="section-block">
+        <h2>Choose a belief to rewire</h2>
+
+        <div class="belief-grid" id="beliefGrid">
+          <button class="belief-btn active" data-belief="I have to be perfect to be loved">
+            I have to be perfect
+          </button>
+          <button class="belief-btn" data-belief="My needs are too much for others">
+            My needs are too much
+          </button>
+          <button class="belief-btn" data-belief="I have to keep everyone happy to be safe">
+            I have to keep everyone happy
+          </button>
+          <button class="belief-btn" data-belief="I am only safe when I stay quiet">
+            I am only safe when I stay quiet
+          </button>
+          <button class="belief-btn" data-belief="I have to do everything alone">
+            I have to do everything alone
+          </button>
+          <button class="belief-btn" data-belief="Rest means I am lazy or failing">
+            Rest means I am lazy
+          </button>
+        </div>
+      </div>
+
+      <div class="rewire-card">
+        <div class="columns">
+          <div class="column-box">
+            <label for="thenText">What I learned then</label>
+            <textarea id="thenText" placeholder="What did I learn I had to do to feel loved, safe, or accepted?"></textarea>
+          </div>
+
+          <div class="column-box">
+            <label for="nowText">What’s actually true now</label>
+            <textarea id="nowText" placeholder="What do I know now that my younger self did not know then?"></textarea>
+          </div>
+
+          <div class="column-box">
+            <label for="newBelief">New belief I choose</label>
+            <textarea id="newBelief" placeholder="What truth feels more loving, grounded, and real today?"></textarea>
+          </div>
+        </div>
+
+        <div class="younger-self-box">
+          <label for="youngerSelf">Say this to your younger self</label>
+          <textarea id="youngerSelf" placeholder="What would you want your younger self to hear with tenderness now?"></textarea>
+        </div>
+
+        <div class="actions">
+          <button id="fillExampleBtn" class="action-btn secondary">Use example</button>
+          <button id="clearBtn" class="action-btn ghost">Clear</button>
+          <button id="copyBtn" class="action-btn primary">Copy reflection</button>
+        </div>
+
+        <div class="reflection-preview">
+          <h3>Your Reflection</h3>
+          <div id="previewContent" class="preview-content">
+            <p><strong>What I learned then:</strong> I have to be perfect to be loved.</p>
+            <p><strong>What’s actually true now:</strong> Love, safety, and worth are not something I have to earn.</p>
+            <p><strong>New belief I choose:</strong> I am already worthy, even when I struggle.</p>
+            <p><strong>Say this to your younger self:</strong> You never had to be perfect to deserve love.</p>
+            <p><strong>Empowering truth:</strong> <span id="empowerText">My worth is inherent. I do not have to earn it.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
